@@ -1,0 +1,116 @@
+{
+  "about": "TRINKET, pack 4: auxiliary percussion for dusty, sample-driven hip-hop. A drum engine that sounds (shift and T1 on a drum sound playing the drum sampler): eight categories of real acoustic and found-object percussion (CHIME, BLOCK, BELL, SHAKE, SCRAPE, JINGLE, SKIN, JUNK), 185 articulations, velocity layers, round-robin takes and 31 tempo-synced gestures across the drum's 24 keys, from 280 VCSL recordings (CC0) in the pack's folder trinket (user/pf/trinket/). One category in memory at a time. Knobs: SOURCE, PITCH, DAMP, AGE; with shift STRETCH, ATTACK, DYNAMICS, SPACE; knob clicks: category, LOCKED/HUMAN, REVERSE, factory sounds. Eleven more values kept with the sound (base 65). It changes no place of the firmware. Holding Help shows a guide, every key's articulation and diagnostics.",
+  "name": "trinket",
+  "version": 5,
+  "interface": 1,
+  "build": "build_trinket",
+  "sources": [
+    "examples/trinket/trinket.cpp",
+    "examples/trinket/trinket_card.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "card": {
+    "level": 10,
+    "frame": "trinket_frame",
+    "pick": null,
+    "pictures": false,
+    "input": "trinket_input",
+    "folders": [
+      {}
+    ],
+    "asks": [
+      {
+        "kind": "drum engine",
+        "name": "trinket",
+        "shown": "trinket_shown",
+        "render": "trinket_render",
+        "reset": null,
+        "cycles": 40000,
+        "voice_bytes": 9188,
+        "voice_align": 4,
+        "stereo": true,
+        "more": [
+          {
+            "name": "source",
+            "low": 0,
+            "high": 7,
+            "start": 0
+          },
+          {
+            "name": "pitch",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "damp",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "age",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "variation",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "attack",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "dynamics",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "space",
+            "low": 0,
+            "high": 100,
+            "start": 0
+          },
+          {
+            "name": "mode",
+            "low": 0,
+            "high": 1,
+            "start": 0
+          },
+          {
+            "name": "reverse",
+            "low": 0,
+            "high": 1,
+            "start": 0
+          },
+          {
+            "name": "stretch",
+            "low": 50,
+            "high": 200,
+            "start": 100
+          }
+        ]
+      },
+      {
+        "kind": "memory",
+        "name": "sample",
+        "bytes": 2097152,
+        "align": 32
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}
